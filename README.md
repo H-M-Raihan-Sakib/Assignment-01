@@ -12,3 +12,4 @@ This repository contains solutions for Assignment 01 of the Programming Hero Nex
 - Utility Types
 - Type Narrowing
 - Functions
+- OOP
